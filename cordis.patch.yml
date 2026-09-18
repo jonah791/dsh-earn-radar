@@ -1,0 +1,4 @@
+- insert:
+    - id: agent-earn-radar
+      name: dsh-earn-radar
+      config: {}
